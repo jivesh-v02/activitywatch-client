@@ -25,3 +25,6 @@
 [submodule "aw-watcher-input"]
 	path = aw-watcher-input
 	url = https://github.com/ActivityWatch/aw-watcher-input.git
+[submodule "aw-watcher-web"]
+	path = aw-watcher-web
+	url = https://github.com/ActivityWatch/aw-watcher-web.git
